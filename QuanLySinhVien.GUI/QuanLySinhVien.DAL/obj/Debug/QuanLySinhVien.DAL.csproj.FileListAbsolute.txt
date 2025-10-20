@@ -1,0 +1,7 @@
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\bin\Debug\QuanLySinhVien.DAL.dll.config
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\bin\Debug\QuanLySinhVien.DAL.dll
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\bin\Debug\QuanLySinhVien.DAL.pdb
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\obj\Debug\QuanLySinhVien.DAL.csproj.AssemblyReference.cache
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\obj\Debug\QuanLySinhVien.DAL.csproj.CoreCompileInputs.cache
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\obj\Debug\QuanLySinhVien.DAL.dll
+D:\QuanLySinhVien.GUI\QuanLySinhVien.DAL\obj\Debug\QuanLySinhVien.DAL.pdb

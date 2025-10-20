@@ -1,0 +1,11 @@
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.BUS.dll.config
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.BUS.dll
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.BUS.pdb
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.DAL.dll
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.DAL.pdb
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\bin\Debug\QuanLySinhVien.DAL.dll.config
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\obj\Debug\QuanLySinhVien.BUS.csproj.AssemblyReference.cache
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\obj\Debug\QuanLySinhVien.BUS.csproj.CoreCompileInputs.cache
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\obj\Debug\QuanLySi.B2216A61.Up2Date
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\obj\Debug\QuanLySinhVien.BUS.dll
+D:\QuanLySinhVien.GUI\QuanLySinhVien.BUS\obj\Debug\QuanLySinhVien.BUS.pdb

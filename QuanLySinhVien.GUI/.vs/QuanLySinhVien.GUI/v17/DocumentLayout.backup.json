@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QuanLySinhVien.GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlydiemmon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlydiemmon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlyhocphi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlyhocphi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlyhocphi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlyhocphi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlysinhvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlysinhvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\dangkychuyennganh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\dangkychuyennganh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\dangkychuyennganh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\dangkychuyennganh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlyhocphi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlyhocphi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\dangkychuyennganh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\dangkychuyennganh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.dal\\enities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|solutionrelative:quanlysinhvien.dal\\enities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.bus\\studentbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|solutionrelative:quanlysinhvien.bus\\studentbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\quanlysinhvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\quanlysinhvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|solutionrelative:quanlysinhvien.dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74081B81-7CE2-47F3-A29D-0A2F0D1E99AE}|QuanLySinhVien.GUI\\QuanLySinhVien.GUI.csproj|solutionrelative:quanlysinhvien.gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.bus\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|solutionrelative:quanlysinhvien.bus\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|solutionrelative:quanlysinhvien.dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.bus\\majorbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|solutionrelative:quanlysinhvien.bus\\majorbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.bus\\facultybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AC03FC-5989-4244-9D6A-0F3E43807B07}|QuanLySinhVien.BUS\\QuanLySinhVien.BUS.csproj|solutionrelative:quanlysinhvien.bus\\facultybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.dal\\enities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|solutionrelative:quanlysinhvien.dal\\enities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|d:\\quanlysinhvien.gui\\quanlysinhvien.dal\\enities\\major.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0FED16-534F-495B-A929-DEC911E95C51}|QuanLySinhVien.DAL\\QuanLySinhVien.DAL.csproj|solutionrelative:quanlysinhvien.dal\\enities\\major.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyDiemMon.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyDiemMon.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLyDiemMon.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyDiemMon.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLyDiemMon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:35:03.607Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuanLyHocPhi.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAQwCIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:00:36.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuanLySinhVien.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAIAwwBwBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:02:14.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DangKyChuyenNganh.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAhwGAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:50:08.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuanLySinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLySinhVien.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLySinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:27:18.562Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuanLySinhVien.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLySinhVien.Designer.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.Designer.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLySinhVien.Designer.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAwAoBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:02:25.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuanLyHocPhi.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLyHocPhi.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLyHocPhi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:44:10.973Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DangKyChuyenNganh.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\DangKyChuyenNganh.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\DangKyChuyenNganh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:18:46.315Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QuanLyHocPhi.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLyHocPhi.Designer.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLyHocPhi.Designer.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLyHocPhi.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:09:58.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentBUS.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\StudentBUS.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.BUS\\StudentBUS.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\StudentBUS.cs",
+              "RelativeToolTip": "QuanLySinhVien.BUS\\StudentBUS.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:28:15.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DangKyChuyenNganh.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\DangKyChuyenNganh.Designer.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\DangKyChuyenNganh.Designer.cs",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\DangKyChuyenNganh.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:19:08.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Student.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.DAL\\Enities\\Student.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Student.cs",
+              "RelativeToolTip": "QuanLySinhVien.DAL\\Enities\\Student.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAwIIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:30:14.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\DbHelper.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.DAL\\DbHelper.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\DbHelper.cs",
+              "RelativeToolTip": "QuanLySinhVien.DAL\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:27:59.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QuanLySinhVien.resx",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.resx",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\QuanLySinhVien.resx",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\QuanLySinhVien.resx",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\QuanLySinhVien.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-20T05:16:21.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Faculty.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Faculty.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.DAL\\Enities\\Faculty.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Faculty.cs",
+              "RelativeToolTip": "QuanLySinhVien.DAL\\Enities\\Faculty.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:30:34.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\App.config",
+              "RelativeDocumentMoniker": "QuanLySinhVien.GUI\\App.config",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.GUI\\App.config",
+              "RelativeToolTip": "QuanLySinhVien.GUI\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-20T05:00:53.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\App.config",
+              "RelativeDocumentMoniker": "QuanLySinhVien.DAL\\App.config",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\App.config",
+              "RelativeToolTip": "QuanLySinhVien.DAL\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-20T04:13:16.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\App.config",
+              "RelativeDocumentMoniker": "QuanLySinhVien.BUS\\App.config",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\App.config",
+              "RelativeToolTip": "QuanLySinhVien.BUS\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-20T04:58:34.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FacultyBUS.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\FacultyBUS.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.BUS\\FacultyBUS.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\FacultyBUS.cs",
+              "RelativeToolTip": "QuanLySinhVien.BUS\\FacultyBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:15:39.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MajorBUS.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\MajorBUS.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.BUS\\MajorBUS.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.BUS\\MajorBUS.cs",
+              "RelativeToolTip": "QuanLySinhVien.BUS\\MajorBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:16:13.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Major.cs",
+              "DocumentMoniker": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Major.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien.DAL\\Enities\\Major.cs",
+              "ToolTip": "D:\\QuanLySinhVien.GUI\\QuanLySinhVien.DAL\\Enities\\Major.cs",
+              "RelativeToolTip": "QuanLySinhVien.DAL\\Enities\\Major.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:30:30.072Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
